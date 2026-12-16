@@ -36,13 +36,6 @@ npm install && npm run build
 php artisan serve
 ```
 
-The seeder creates sample team accounts and two weeks of activity history. Open `http://localhost:8000` and sign in with one of the seeded accounts (password: `password`):
-
-| Role | Email | Staff ID |
-|---|---|---|
-| Team lead (admin) | admin@dailytracker.test | NPT-0001 |
-| Support engineer | kwame@dailytracker.test | NPT-0002 |
-
 Run the test suite:
 
 ```bash
